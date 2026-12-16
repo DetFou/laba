@@ -1,0 +1,50 @@
+body {
+  margin: 20px;
+  color: black;
+  background: white;
+}
+
+main {
+  max-width: 1000px;
+  margin: auto;
+}
+
+select {
+  max-width: 100%;
+  color: black;
+}
+
+.dashboard {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 20px;
+}
+
+.chart {
+  position: relative;
+  height: 360px;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+caption {
+  margin-bottom: 5px;
+}
+
+th, td {
+  border: 1px solid black;
+  padding: 4px 8px;
+}
+
+@media (max-width: 650px) {
+  .dashboard {
+    display: block;
+  }
+
+  table {
+    margin-top: 15px;
+  }
+}
