@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Проверка формы регистрации</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="form.js"></script>
+</head>
+<body>
+  <main class="container">
+    <div class="picture">
+      <img src="illustration.svg" alt="" width="480" height="511">
+    </div>
+    <form id="form" novalidate>
+      <a href="../index.html">К списку работ</a>
+      <h1>Регистрация</h1>
+
+      <label for="username">Имя пользователя</label>
+      <input id="username" name="username" autocomplete="username" aria-describedby="username-error" required>
+      <p class="error" id="username-error"></p>
+
+      <label for="email">Электронная почта</label>
+      <input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-error" required>
+      <p class="error" id="email-error"></p>
+
+      <label for="password">Пароль</label>
+      <input id="password" type="password" autocomplete="new-password" aria-describedby="password-rules password-error" required>
+      <ul id="password-rules">
+        <li>Строчная буква</li>
+        <li>Заглавная буква</li>
+        <li>Цифра</li>
+        <li>Минимум 8 символов</li>
+      </ul>
+      <p class="error" id="password-error"></p>
+
+      <label for="confirmation">Повторите пароль</label>
+      <input id="confirmation" type="password" autocomplete="new-password" aria-describedby="confirmation-error" required>
+      <p class="error" id="confirmation-error"></p>
+
+      <button type="submit">Зарегистрироваться</button>
+      <p id="form-error" role="alert"></p>
+    </form>
+  </main>
+</body>
+</html>

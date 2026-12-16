@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Среднемесячная температура</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.9/dist/chart.umd.min.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main>
+    <p><a href="../index.html">К списку работ</a></p>
+    <header>
+      <h1>Среднемесячная температура</h1>
+      <div>
+        <label for="city">Вариант (ID города)</label>
+        <select id="city" disabled></select>
+      </div>
+    </header>
+
+    <p id="status" role="status">Загрузка данных…</p>
+    <section id="results" aria-labelledby="location" hidden>
+      <h2 id="location"></h2>
+      <div class="dashboard">
+        <div class="chart">
+          <canvas id="temperature" role="img" aria-label="График средней максимальной и минимальной температуры по месяцам"></canvas>
+        </div>
+        <table>
+          <caption>Температура по месяцам, °C</caption>
+          <thead>
+            <tr><th scope="col">Месяц</th><th scope="col">Макс.</th><th scope="col">Мин.</th></tr>
+          </thead>
+          <tbody id="temperatures"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
